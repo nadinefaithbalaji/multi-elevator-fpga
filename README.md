@@ -10,6 +10,23 @@ A two-car, eight-floor elevator controller written in Verilog, with built-in tra
 - AXI4-Lite register interface to the Zynq processing system
 - LEDs show the selected car's floor and motion (SW0 selects the car)
 
+## Demo
+**Car 0 at floor 1, moving** (LD0 and LD3 lit)
+
+![Board showing car 0 moving at floor 1](docs/board_floor1_moving.png)
+
+**Car 1 stopped at floor 4** (LD2 lit)
+
+![Board showing car 1 at floor 4](docs/board_car1_floor4.png)
+
+**Register readout over JTAG after two hall calls to floor 3**
+
+![XSDB output showing both cars at floor 3](docs/xsdb_output.png)
+
+**Simulation: one call served, including the door sequence**
+
+![Vivado waveform](docs/simulation_waveform.png)
+
 ## Running the simulation
 1. Create a Vivado project (tested with 2025.2) for part `xc7z020clg400-1`.
 2. Add the `.v` and `.vh` design files as design sources and the `tb_*.v` files as simulation sources.
