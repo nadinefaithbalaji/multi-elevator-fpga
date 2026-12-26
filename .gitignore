@@ -1,0 +1,9 @@
+*.zip
+*.bit
+*.jou
+*.log
+*.runs/
+*.cache/
+*.sim/
+*.hw/
+.Xil/
